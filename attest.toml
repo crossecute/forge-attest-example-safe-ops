@@ -1,6 +1,6 @@
-# Worked claims for forge-attest v1.4.1, with live queue checks disabled.
+# Worked claims for forge-attest v1.5.0, with live queue checks disabled.
 producer_repo = "https://github.com/crossecute/forge-attest-example-safe-ops"
-producer_commit = "29f883d0290da69eac5da9c61e0fa3daf760c8b1"
+producer_commit = "9dfe0c906b7cfbbae390cd18d511c48268baf4d1"
 producer_setup = ""
 
 [[run]]
@@ -82,7 +82,7 @@ chain_id = "1"
 safe_address = "0x111CEEee040739fD91D29C34C33E6B3E112F2177"
 safe_nonce = "46"
 safe_network = ""
-expected_output_sha256 = "c63bc0484780d9ee34a7a8cce3626dbea1eae0d515131000b9e7acf376da5fac"
+expected_output_sha256 = "6dbc20b77dc94aac3a354c85c914ced441e1b9967d26d68ab0396bd3d70a5a80"
 expected_canonical_sha256 = "3b8922f5480632cbb5abd0394f054afd9fb83c85b1c532307164e58a827b87d6"
 expected_safe_tx_hash = "0x3599ecc8b2c3b9aec60eb9906199c9df9e4047f84a37e708c9bec7c1699ba21e"
 
@@ -93,7 +93,7 @@ chain_id = "1"
 safe_address = "0x111CEEee040739fD91D29C34C33E6B3E112F2177"
 safe_nonce = "47"
 safe_network = ""
-expected_output_sha256 = "82c5a7ce80123dbb1ee8482bb35fabb096a253d1d83b47f7224eef53d2693f46"
+expected_output_sha256 = "e6448e9af5b250d1786ddd3eae235c822cda10a72ce51e9bdba5ad14eed07bca"
 expected_canonical_sha256 = "86f723776bd59e332774877f60d7a04146b62c4d1d3f86918267e4d0360d94a0"
 expected_safe_tx_hash = "0x56987e4d84567124bd980cf29c167969d490e947ea564b5d3ec3a5b5ba450dfb"
 

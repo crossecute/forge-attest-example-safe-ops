@@ -2,9 +2,9 @@
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 VERIFIER="$(cd "${1:?usage: bash test/features.sh /path/to/forge-attest}" && pwd)"
-RELEASE=ac95bde3d0bf30530bf0140e63f69887bf663720
+RELEASE=2e44752f8aa95eb7dcf8765d1ba93dc6afff0daa
 [[ "$(git -C "$VERIFIER" rev-parse HEAD)" == "$RELEASE" ]] || {
-  echo "Expected forge-attest v1.4.1 ($RELEASE)" >&2
+  echo "Expected forge-attest v1.5.0 ($RELEASE)" >&2
   exit 1
 }
 TMP=$(mktemp -d)
