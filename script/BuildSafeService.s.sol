@@ -20,7 +20,7 @@ contract BuildSafeService is SafeTransferExample {
             txHash,
             '","safeTxHash":"',
             txHash,
-            '","origin":"forge-attest v1.3.0 example"}\n'
+            '","origin":"forge-attest example"}\n'
         );
     }
 }
