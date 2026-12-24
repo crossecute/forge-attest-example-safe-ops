@@ -1,4 +1,4 @@
-# Worked claims for forge-attest v1.5.0, with live queue checks disabled.
+# Worked claims for forge-attest v1.6.0, with live queue checks disabled.
 producer_repo = "https://github.com/crossecute/forge-attest-example-safe-ops"
 producer_commit = "9dfe0c906b7cfbbae390cd18d511c48268baf4d1"
 producer_setup = ""
